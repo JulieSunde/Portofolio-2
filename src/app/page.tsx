@@ -23,9 +23,9 @@ const projects = [
   {
     number: "03",
     category: "SEMESTER PROJECT 2",
-    title: "Semester Project 2",
+    title: "Auction House",
     description:
-      "A digital project bringing together design, functionality and development.",
+      "A responsive and interactive auction platform designed to allow users to see listings, create listings, place bids, and track their credit balance.",
     href: "/projects/semester-project-2",
     color: "bg-[#D8E1D5]",
   },
