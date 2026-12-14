@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 const projects = [
@@ -138,7 +137,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about" className="mx-auto max-w-7xl px-6 py-24 md:px-12 md:py-32">
+      <section
+        id="about"
+        className="mx-auto max-w-7xl px-6 py-24 md:px-12 md:py-32"
+      >
         <p className="mb-5 text-xs font-semibold tracking-[0.25em] text-[#71836B]">
           A LITTLE ABOUT ME
         </p>

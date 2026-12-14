@@ -58,7 +58,6 @@ export default function BlendShopPage() {
   return (
     <main className="min-h-screen bg-[#F7F5ED] text-[#243B32]">
       <div className="mx-auto max-w-6xl px-6 py-8 md:px-10">
-
         <Link
           href="/"
           className="inline-flex items-center gap-2 text-sm text-[#526B50] transition hover:text-[#243B32]"
@@ -79,10 +78,9 @@ export default function BlendShopPage() {
           </h1>
 
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#526B50]">
-            Blend Shop is a responsive e-commerce application built with
-            Next.js and React. The project focuses on creating a smooth
-            shopping experience, from discovering products to completing
-            checkout.
+            Blend Shop is a responsive e-commerce application built with Next.js
+            and React. The project focuses on creating a smooth shopping
+            experience, from discovering products to completing checkout.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-6">
@@ -113,19 +111,19 @@ export default function BlendShopPage() {
           </div>
         </section>
 
-<section className="pb-16 md:pb-20">
-  <div className="overflow-hidden border border-[#D9DDCE]">
-    <img
-      src="/images/blend-shop-homepage.png"
-      alt="Screenshot of the Blend Shop online store"
-      className="h-auto w-full"
-    />
-  </div>
+        <section className="pb-16 md:pb-20">
+          <div className="overflow-hidden border border-[#D9DDCE]">
+            <img
+              src="/images/blend-shop-homepage.png"
+              alt="Screenshot of the Blend Shop online store"
+              className="h-auto w-full"
+            />
+          </div>
 
-  <p className="mt-3 text-xs text-[#71836A]">
-    Blend Shop — Online store interface.
-  </p>
-</section>
+          <p className="mt-3 text-xs text-[#71836A]">
+            Blend Shop — Online store interface.
+          </p>
+        </section>
 
         <section className="border-t border-[#D9DDCE] py-16 md:py-20">
           <div className="grid gap-10 md:grid-cols-[1fr_2fr]">
@@ -165,10 +163,10 @@ export default function BlendShopPage() {
 
             <div className="max-w-2xl">
               <p className="leading-relaxed text-[#526B50]">
-                The project was developed using a modern React-based
-                technology stack. These tools made it possible to build
-                reusable components, manage application state and create a
-                responsive user interface.
+                The project was developed using a modern React-based technology
+                stack. These tools made it possible to build reusable
+                components, manage application state and create a responsive
+                user interface.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -213,9 +211,7 @@ export default function BlendShopPage() {
                   <span className="text-sm text-[#71836A]">
                     {feature.number}
                   </span>
-                  <h3 className="mt-3 text-xl font-medium">
-                    {feature.title}
-                  </h3>
+                  <h3 className="mt-3 text-xl font-medium">{feature.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#526B50]">
                     {feature.description}
                   </p>
@@ -242,8 +238,7 @@ export default function BlendShopPage() {
                 <p className="mt-2 leading-relaxed text-[#526B50]">
                   Product cards were refined to create more consistent heights
                   and alignment. Product titles and tags now have reserved
-                  space, while prices remain aligned at the bottom of each
-                  card.
+                  space, while prices remain aligned at the bottom of each card.
                 </p>
               </div>
 
@@ -253,9 +248,9 @@ export default function BlendShopPage() {
                 </h3>
                 <p className="mt-2 leading-relaxed text-[#526B50]">
                   Product images and spacing were adjusted to create a more
-                  balanced layout. The aim was to make important information
-                  and the Add to Cart button easier to reach without
-                  unnecessary scrolling.
+                  balanced layout. The aim was to make important information and
+                  the Add to Cart button easier to reach without unnecessary
+                  scrolling.
                 </p>
               </div>
 
