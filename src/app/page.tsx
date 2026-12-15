@@ -25,7 +25,7 @@ const projects = [
     title: "Auction House",
     description:
       "A responsive and interactive auction platform designed to allow users to see listings, create listings, place bids, and track their credit balance.",
-    href: "/projects/semester-project-2",
+    href: "/projects/auction-house",
     color: "bg-[#D8E1D5]",
   },
 ];
