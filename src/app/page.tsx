@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const projects = [
   {
@@ -37,23 +39,7 @@ const projects = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#F7F6EF] text-[#263D30]">
-      <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-7 md:px-12">
-        <Link href="/" className="text-lg font-bold tracking-tight">
-          JULIE SUNDE<span className="text-[#829477]">.</span>
-        </Link>
-
-        <nav className="flex gap-6 text-sm">
-          <a href="#work" className="transition hover:text-[#829477]">
-            Work
-          </a>
-          <a href="#about" className="transition hover:text-[#829477]">
-            About
-          </a>
-          <a href="#contact" className="transition hover:text-[#829477]">
-            Contact
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       <section className="mx-auto max-w-7xl px-6 pb-24 pt-20 md:px-12 md:pb-32 md:pt-32">
         <p className="mb-8 text-xs font-semibold tracking-[0.25em] text-[#71836B]">
@@ -164,34 +150,55 @@ export default function Home() {
         <p className="mb-5 text-xs font-semibold tracking-[0.25em] text-[#71836B]">
           A LITTLE ABOUT ME
         </p>
+
         <h2 className="max-w-3xl text-4xl font-medium leading-tight tracking-tight md:text-6xl">
           Curious by nature. Creative by choice.
         </h2>
+
         <p className="mt-8 max-w-xl leading-relaxed text-[#687466]">
-          I enjoy turning ideas into digital experiences, learning new
+          I'm a front-end development student with a passion for creating
+          digital experiences that are both visually appealing and easy to use.
+          I enjoy turning ideas into functional websites, exploring new
           technologies and finding thoughtful ways to solve problems through
           design and development.
         </p>
+
+        <p className="mt-4 max-w-xl leading-relaxed text-[#687466]">
+          Throughout my studies, I've developed experience with HTML, CSS,
+          JavaScript, React, Next.js and TypeScript. I'm always curious to learn
+          more, improve my skills and explore new ways to combine creativity
+          with technology.
+        </p>
+
+        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm font-semibold">
+          <a
+            href="https://github.com/JulieSunde"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border-b border-[#829477] pb-1 transition hover:text-[#829477]"
+          >
+            GITHUB ↗
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/julie-sunde/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border-b border-[#829477] pb-1 transition hover:text-[#829477]"
+          >
+            LINKEDIN ↗
+          </a>
+
+          <a
+            href="mailto:julie.sunde@outlook.com"
+            className="border-b border-[#829477] pb-1 transition hover:text-[#829477]"
+          >
+            EMAIL ↗
+          </a>
+        </div>
       </section>
 
-      <footer
-        id="contact"
-        className="bg-[#263D30] px-6 py-12 text-[#F7F6EF] md:px-12"
-      >
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 md:flex-row md:items-end">
-          <div>
-            <p className="mb-3 text-xs tracking-[0.2em] text-[#B9C6B0]">
-              HAVE A PROJECT IN MIND?
-            </p>
-            <h2 className="text-4xl font-medium md:text-5xl">
-              Let&apos;s connect.
-            </h2>
-          </div>
-          <p className="text-sm text-[#B9C6B0]">
-            Julie Sunde · Frontend Development · 2026
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }

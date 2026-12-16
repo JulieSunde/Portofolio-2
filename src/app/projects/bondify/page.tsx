@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const features = [
   {
@@ -54,7 +56,8 @@ const technologies = [
 export default function BondifyPage() {
   const [copied, setCopied] = useState(false);
 
-  const githubUrl = "https://github.com/JulieSunde/Bondify-Social-media-app/blob/master/README.md";
+  const githubUrl =
+    "https://github.com/JulieSunde/Bondify-Social-media-app/blob/master/README.md";
 
   const liveUrl = "https://css-framework-jnk.netlify.app";
 
@@ -67,9 +70,10 @@ export default function BondifyPage() {
       setCopied(false);
     }
   }
-
   return (
     <main className="min-h-screen bg-[#F7F5ED] text-[#243B32]">
+      <SiteHeader />
+
       <div className="mx-auto max-w-6xl px-6 py-12 md:px-10 md:py-20">
         <Link
           href="/"
@@ -131,15 +135,15 @@ export default function BondifyPage() {
 
         <section className="mb-20 md:mb-28">
           <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
-                <Image
-                    src="/images/bondify-homepage.png"
-                    alt="Bondify homepage"
-                    width={1600}
-                    height={900}
-                    className="h-auto w-full rounded-xl"
-                    priority
-                />
-                </div>
+            <Image
+              src="/images/bondify-homepage.png"
+              alt="Bondify homepage"
+              width={1600}
+              height={900}
+              className="h-auto w-full rounded-xl"
+              priority
+            />
+          </div>
           <p className="mt-4 text-center text-xs text-[#71836A]">
             Bondify – Social media feed
           </p>
@@ -315,15 +319,8 @@ export default function BondifyPage() {
             </a>
           </div>
         </section>
-
-        <footer className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-[#D9DDCE] pt-8 text-sm text-[#71836A]">
-          <Link href="/" className="transition hover:text-[#243B32]">
-            ← Back to all projects
-          </Link>
-
-          <p>Portfolio 2026</p>
-        </footer>
       </div>
+      <SiteFooter />
     </main>
   );
 }
