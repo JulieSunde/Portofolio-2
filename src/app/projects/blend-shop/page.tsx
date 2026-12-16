@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const features = [
   {
@@ -112,13 +113,15 @@ export default function BlendShopPage() {
         </section>
 
         <section className="pb-16 md:pb-20">
-          <div className="overflow-hidden border border-[#D9DDCE]">
-            <img
-              src="/images/blend-shop-homepage.png"
-              alt="Screenshot of the Blend Shop online store"
-              className="h-auto w-full"
-            />
-          </div>
+          <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
+                <Image
+                    src="/images/blend-shop-homepage.png"
+                    alt="Blend shop homepage"
+                    width={1600}
+                    height={900}
+                    className="h-auto w-full rounded-xl"
+                />
+                </div>
 
           <p className="mt-3 text-xs text-[#71836A]">
             Blend Shop — Online store interface.

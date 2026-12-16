@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const features = [
   {
@@ -130,12 +131,15 @@ export default function BondifyPage() {
 
         <section className="mb-20 md:mb-28">
           <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
-            <img
-              src="/images/bondify-homepage.png"
-              alt="Bondify social media application showing the feed page"
-              className="h-auto w-full rounded-xl"
-            />
-          </div>
+                <Image
+                    src="/images/bondify-homepage.png"
+                    alt="Bondify homepage"
+                    width={1600}
+                    height={900}
+                    className="h-auto w-full rounded-xl"
+                    priority
+                />
+                </div>
           <p className="mt-4 text-center text-xs text-[#71836A]">
             Bondify – Social media feed
           </p>

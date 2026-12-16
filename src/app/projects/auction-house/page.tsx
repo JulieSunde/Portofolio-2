@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
+
 
 const features = [
   {
@@ -131,13 +133,16 @@ export default function AuctionHousePage() {
         </section>
 
         <section className="mb-20 md:mb-28">
-          <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
-            <img
-              src="/images/auctionhouse-homepage.png"
-              alt="Auction House marketplace homepage"
-              className="h-auto w-full rounded-xl"
-            />
-          </div>
+    <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
+        <Image
+            src="/images/auction-house-homepage.png"
+            alt="Auction House marketplace homepage"
+            width={1600}
+            height={900}
+            className="h-auto w-full rounded-xl"
+            priority
+        />
+        </div>
           <p className="mt-4 text-center text-xs text-[#71836A]">
             Auction House – Marketplace homepage
           </p>
