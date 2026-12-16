@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const projects = [
   {
@@ -8,6 +9,7 @@ const projects = [
     description:
       "A social media platform designed to bring people and conversations together.",
     href: "/projects/bondify",
+    image: "/images/bondify-homepage.png",
     color: "bg-[#DCE5D5]",
   },
   {
@@ -17,6 +19,7 @@ const projects = [
     description:
       "An online shopping experience built with React, Next.js and TypeScript.",
     href: "/projects/blend-shop",
+    image: "/images/blend-shop-homepage.png",
     color: "bg-[#E8E8D8]",
   },
   {
@@ -24,8 +27,9 @@ const projects = [
     category: "SEMESTER PROJECT 2",
     title: "Auction House",
     description:
-      "A responsive and interactive auction platform designed to allow users to see listings, create listings, place bids, and track their credit balance.",
+      "Explore auction listings, create your own listings and take part in an online marketplace.",
     href: "/projects/auction-house",
+    image: "/images/auction-house-homepage.png",
     color: "bg-[#D8E1D5]",
   },
 ];
@@ -104,17 +108,33 @@ export default function Home() {
               >
                 <Link href={project.href} className="block">
                   <div
-                    className={`${project.color} relative flex min-h-64 items-end justify-between overflow-hidden p-8 transition duration-300 group-hover:brightness-[0.97] md:min-h-80 md:p-12`}
+                    className={`${project.color} relative grid min-h-64 grid-cols-[13fr_7fr] overflow-hidden transition duration-300 group-hover:brightness-[0.97] md:min-h-80`}
                   >
-                    <span className="absolute right-8 top-8 text-sm text-[#526B50]">
-                      / {project.number}
-                    </span>
-                    <span className="text-4xl font-medium tracking-tight md:text-6xl">
-                      {project.title}
-                    </span>
-                    <span className="text-2xl transition-transform group-hover:translate-x-2">
-                      ↗
-                    </span>
+                    <div className="relative min-h-64 p-3 md:min-h-80 md:p-5">
+                      <div className="relative h-full min-h-56 w-full overflow-hidden rounded-sm">
+                        <Image
+                          src={project.image}
+                          alt={`${project.title} project screenshot`}
+                          fill
+                          sizes="(max-width: 768px) 60vw, 30vw"
+                          className="object-contain transition duration-500"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="relative flex flex-col justify-between p-4 md:p-8">
+                      <span className="text-sm text-[#526B50]">
+                        / {project.number}
+                      </span>
+
+                      <span className="text-2xl font-medium tracking-tight md:text-4xl">
+                        {project.title}
+                      </span>
+
+                      <span className="text-2xl transition-transform group-hover:translate-x-2">
+                        ↗
+                      </span>
+                    </div>
                   </div>
 
                   <div className="flex flex-col justify-between gap-3 py-5 sm:flex-row sm:items-start">

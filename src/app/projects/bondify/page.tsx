@@ -54,7 +54,7 @@ const technologies = [
 export default function BondifyPage() {
   const [copied, setCopied] = useState(false);
 
-  const githubUrl = "https://github.com/JulieSunde/Bondify-Social-media-app";
+  const githubUrl = "https://github.com/JulieSunde/Bondify-Social-media-app/blob/master/README.md";
 
   const liveUrl = "https://css-framework-jnk.netlify.app";
 

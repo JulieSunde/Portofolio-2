@@ -57,8 +57,8 @@ const technologies = [
 export default function AuctionHousePage() {
   const [copied, setCopied] = useState(false);
 
-  const githubUrl =
-    "https://github.com/JulieSunde/SemesterProject2-Auction";
+ const githubUrl =
+  "https://github.com/JulieSunde/SemesterProject2-Auction/blob/master/README.md";
 
   const liveUrl = "https://auctionhouse-sem2.netlify.app/";
 

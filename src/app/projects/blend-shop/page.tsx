@@ -102,7 +102,7 @@ export default function BlendShopPage() {
             </a>
 
             <a
-              href="https://github.com/NoroffFEU/jsfw-2025-v1-u-js-frameworks-ca/blob/main/README.md"
+              href="https://github.com/NoroffFEU/jsfw-2025-v1-u-js-frameworks-ca/blob/master/README.md"
               target="_blank"
               rel="noopener noreferrer"
               className="border-b border-[#526B50] pb-1 text-sm transition hover:text-[#71836A]"
@@ -290,7 +290,7 @@ export default function BlendShopPage() {
               </a>
 
               <a
-                href="https://github.com/NoroffFEU/jsfw-2025-v1-u-js-frameworks-ca/blob/main/README.md"
+                href="https://github.com/NoroffFEU/jsfw-2025-v1-u-js-frameworks-ca/blob/master/README.md"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border-b border-[#243B32] pb-1 text-sm font-medium transition hover:text-[#71836A]"
