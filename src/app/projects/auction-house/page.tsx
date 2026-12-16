@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import Image from "next/image";
-
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const features = [
   {
@@ -57,8 +58,8 @@ const technologies = [
 export default function AuctionHousePage() {
   const [copied, setCopied] = useState(false);
 
- const githubUrl =
-  "https://github.com/JulieSunde/SemesterProject2-Auction/blob/master/README.md";
+  const githubUrl =
+    "https://github.com/JulieSunde/SemesterProject2-Auction/blob/master/README.md";
 
   const liveUrl = "https://auctionhouse-sem2.netlify.app/";
 
@@ -74,6 +75,8 @@ export default function AuctionHousePage() {
 
   return (
     <main className="min-h-screen bg-[#F7F5ED] text-[#243B32]">
+      <SiteHeader />
+
       <div className="mx-auto max-w-6xl px-6 py-12 md:px-10 md:py-20">
         <Link
           href="/"
@@ -99,9 +102,9 @@ export default function AuctionHousePage() {
           <p className="mb-8 max-w-2xl text-base leading-8 text-[#526B50] md:text-lg">
             Auction House is an auction marketplace developed as part of
             Semester Project 2. The application allows users to create an
-            account, explore auction listings and manage their own listings.
-            The project focuses on API integration, authentication, form
-            handling and creating a responsive user experience.
+            account, explore auction listings and manage their own listings. The
+            project focuses on API integration, authentication, form handling
+            and creating a responsive user experience.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
@@ -133,16 +136,16 @@ export default function AuctionHousePage() {
         </section>
 
         <section className="mb-20 md:mb-28">
-    <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
-        <Image
-            src="/images/auction-house-homepage.png"
-            alt="Auction House marketplace homepage"
-            width={1600}
-            height={900}
-            className="h-auto w-full rounded-xl"
-            priority
-        />
-        </div>
+          <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
+            <Image
+              src="/images/auction-house-homepage.png"
+              alt="Auction House marketplace homepage"
+              width={1600}
+              height={900}
+              className="h-auto w-full rounded-xl"
+              priority
+            />
+          </div>
           <p className="mt-4 text-center text-xs text-[#71836A]">
             Auction House – Marketplace homepage
           </p>
@@ -159,14 +162,14 @@ export default function AuctionHousePage() {
           <div className="max-w-2xl space-y-5 text-base leading-8 text-[#526B50]">
             <p>
               The goal of Auction House was to develop a functional online
-              auction marketplace where users can explore items and create
-              their own listings.
+              auction marketplace where users can explore items and create their
+              own listings.
             </p>
 
             <p>
-              The application connects to the Noroff Auction API to retrieve
-              and manage data. Users can register, log in, view listings and
-              access their personal profile.
+              The application connects to the Noroff Auction API to retrieve and
+              manage data. Users can register, log in, view listings and access
+              their personal profile.
             </p>
 
             <p>
@@ -217,12 +220,8 @@ export default function AuctionHousePage() {
           <div className="grid gap-x-12 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
             {features.map((feature) => (
               <article key={feature.number}>
-                <p className="mb-4 text-sm text-[#71836A]">
-                  {feature.number}
-                </p>
-                <h3 className="mb-3 text-lg font-semibold">
-                  {feature.title}
-                </h3>
+                <p className="mb-4 text-sm text-[#71836A]">{feature.number}</p>
+                <h3 className="mb-3 text-lg font-semibold">{feature.title}</h3>
                 <p className="text-sm leading-7 text-[#526B50]">
                   {feature.description}
                 </p>
@@ -257,8 +256,8 @@ export default function AuctionHousePage() {
               </h3>
               <p className="text-sm leading-7">
                 Improved listing form validation by checking required fields,
-                ensuring that auction end dates are valid and in the future,
-                and validating optional image URLs before submitting.
+                ensuring that auction end dates are valid and in the future, and
+                validating optional image URLs before submitting.
               </p>
             </div>
 
@@ -267,8 +266,8 @@ export default function AuctionHousePage() {
                 Improved submission handling
               </h3>
               <p className="text-sm leading-7">
-                Added submission feedback by disabling the create button while
-                a listing is being submitted. The button is restored after the
+                Added submission feedback by disabling the create button while a
+                listing is being submitted. The button is restored after the
                 request finishes, helping prevent repeated submissions.
               </p>
             </div>
@@ -295,9 +294,8 @@ export default function AuctionHousePage() {
           </h2>
 
           <p className="mx-auto mb-8 max-w-xl text-sm leading-7 text-[#526B50]">
-            Visit the live marketplace or explore the GitHub repository to
-            learn more about the code and development process behind the
-            application.
+            Visit the live marketplace or explore the GitHub repository to learn
+            more about the code and development process behind the application.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4">
@@ -320,15 +318,8 @@ export default function AuctionHousePage() {
             </a>
           </div>
         </section>
-
-        <footer className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-[#D9DDCE] pt-8 text-sm text-[#71836A]">
-          <Link href="/" className="transition hover:text-[#243B32]">
-            ← Back to all projects
-          </Link>
-
-          <p>Portfolio 2026</p>
-        </footer>
       </div>
+      <SiteFooter />
     </main>
   );
 }

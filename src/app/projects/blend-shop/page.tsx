@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const features = [
   {
@@ -58,6 +60,8 @@ export default function BlendShopPage() {
 
   return (
     <main className="min-h-screen bg-[#F7F5ED] text-[#243B32]">
+      <SiteHeader />
+
       <div className="mx-auto max-w-6xl px-6 py-8 md:px-10">
         <Link
           href="/"
@@ -65,7 +69,6 @@ export default function BlendShopPage() {
         >
           <span aria-hidden="true">←</span> Back to portfolio
         </Link>
-
         <section className="pb-12 pt-20 md:pt-28">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-[#71836A]">
             Project 02 / JavaScript Frameworks
@@ -114,14 +117,14 @@ export default function BlendShopPage() {
 
         <section className="pb-16 md:pb-20">
           <div className="overflow-hidden rounded-2xl border border-[#D9DDCE] bg-[#E9E8D9] p-3 shadow-sm md:p-5">
-                <Image
-                    src="/images/blend-shop-homepage.png"
-                    alt="Blend shop homepage"
-                    width={1600}
-                    height={900}
-                    className="h-auto w-full rounded-xl"
-                />
-                </div>
+            <Image
+              src="/images/blend-shop-homepage.png"
+              alt="Blend shop homepage"
+              width={1600}
+              height={900}
+              className="h-auto w-full rounded-xl"
+            />
+          </div>
 
           <p className="mt-3 text-xs text-[#71836A]">
             Blend Shop — Online store interface.
@@ -300,14 +303,8 @@ export default function BlendShopPage() {
             </div>
           </div>
         </section>
-
-        <footer className="flex flex-wrap items-center justify-between gap-4 border-t border-[#D9DDCE] py-8 text-sm text-[#71836A]">
-          <Link href="/" className="transition hover:text-[#243B32]">
-            ← Back to all projects
-          </Link>
-          <span>Portfolio 2026</span>
-        </footer>
       </div>
+      <SiteFooter />
     </main>
   );
 }
