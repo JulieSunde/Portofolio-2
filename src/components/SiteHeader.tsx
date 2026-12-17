@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 export default function SiteHeader() {
@@ -9,24 +8,15 @@ export default function SiteHeader() {
       </Link>
 
       <nav className="flex gap-6 text-sm">
-        <Link
-          href="/#work"
-          className="transition hover:text-[#829477]"
-        >
+        <Link href="/#work" className="transition hover:text-[#829477]">
           Work
         </Link>
 
-        <Link
-          href="/#about"
-          className="transition hover:text-[#829477]"
-        >
+        <Link href="/#about" className="transition hover:text-[#829477]">
           About
         </Link>
 
-        <Link
-          href="/#contact"
-          className="transition hover:text-[#829477]"
-        >
+        <Link href="/#contact" className="transition hover:text-[#829477]">
           Contact
         </Link>
       </nav>

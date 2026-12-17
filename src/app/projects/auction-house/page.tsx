@@ -317,6 +317,13 @@ export default function AuctionHousePage() {
               View GitHub ↗
             </a>
           </div>
+          <Link
+            href="/#work"
+            className="mt-6 inline-flex items-center gap-2 text-sm text-[#526B50] transition hover:text-[#243B32]"
+          >
+            <span aria-hidden="true">←</span>
+            Back to all projects
+          </Link>
         </section>
       </div>
       <SiteFooter />
